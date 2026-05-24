@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>QpalsChat</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script type="module"
+  src="https://cdn.jsdelivr.net/npm/emoji-picker-element@^1/index.js">
+  </script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- LOGIN -->
+
+  <div id="loginBox" class="loginCard">
+
+    <h1>QpalsChat</h1>
+
+    <div class="profilePreview">
+
+      <img
+        id="previewAvatar"
+        src="https://api.dicebear.com/7.x/thumbs/svg?seed=Qpals"
+      >
+
+    </div>
+
+    <input
+      type="text"
+      id="username"
+      placeholder="Username"
+    >
+
+    <input
+      type="email"
+      id="email"
+      placeholder="Email"
+    >
+
+    <input
+      type="password"
+      id="password"
+      placeholder="Password"
+    >
+
+    <button id="signupBtn">
+      Sign Up
+    </button>
+
+    <button id="loginBtn">
+      Login
+    </button>
+
+  </div>
+
+  <!-- CHAT -->
+
+  <div id="chatBox" class="hidden">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+      <div class="leftTop">
+
+        <button id="darkBtn">
+          🌙
+        </button>
+
+        <button id="logoutBtn">
+          Logout
+        </button>
+
+      </div>
+
+      <h2>QpalsChat</h2>
+
+    </div>
+
+    <!-- USERS -->
+
+    <div class="usersBar">
+
+      <button
+        id="groupBtn"
+        class="chatUser">
+
+        🌍 Group Chat
+
+      </button>
+
+      <div id="usersList"></div>
+
+    </div>
+
+    <!-- TITLE -->
+
+    <div id="chatTitle">
+
+      Group Chat
+
+    </div>
+
+    <!-- MESSAGES -->
+
+    <div id="messages"></div>
+
+    <!-- TYPING -->
+
+    <div id="typingStatus"></div>
+
+    <!-- EMOJI -->
+
+    <emoji-picker id="picker"></emoji-picker>
+
+    <!-- SEND -->
+
+    <div class="sendBox">
+
+      <input
+        type="text"
+        id="messageInput"
+        placeholder="Type message..."
+      >
+
+      <button id="gifBtn">
+        GIF
+      </button>
+
+      <button id="emojiBtn">
+        😀
+      </button>
+
+      <button id="sendBtn">
+        Send
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
